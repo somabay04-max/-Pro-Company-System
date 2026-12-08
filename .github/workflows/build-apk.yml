@@ -21,7 +21,7 @@ jobs:
           distribution: temurin
           java-version: "21"
       - name: Download project bundle (includes prebuilt www/ and all assets)
-  curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1472745851014298/dszm9hoyrl0f9t32inqx9e7l/PRO-APK-Project-mobile-final.zip"
+  curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1673219941206589/64d5db67a1qzxdrtcb3ltct1/PRO-APK-Project-mobile-final.zip"
           ls -l /tmp/PRO-APK-Project.zip
           unzip -q /tmp/PRO-APK-Project.zip -d /tmp/bundle
           ls /tmp/bundle/pro-apk-package/pro-mobile/www/index.html
