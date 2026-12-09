@@ -22,7 +22,7 @@ jobs:
           java-version: "21"
       - name: Download project bundle (includes prebuilt www/ and all assets)
         run: |
-          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1410015047829631/lghebdl0vs080inw3brrjibj/PRO-APK-Project-mobile-final.zip"
+          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/4518012901753819/r90zb4mh62qe5mvctjjlzoq3/PRO-APK-Project-mobile-final.zip"
           ls -l /tmp/PRO-APK-Project.zip
           unzip -q /tmp/PRO-APK-Project.zip -d /tmp/bundle
           ls /tmp/bundle/pro-apk-package/pro-mobile/www/index.html
