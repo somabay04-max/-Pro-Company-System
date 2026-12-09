@@ -1,4 +1,3 @@
-
 name: Build APK
 
 on:
@@ -23,7 +22,7 @@ jobs:
           java-version: "21"
       - name: Download project bundle (includes prebuilt www/ and all assets)
         run: |
-          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1239827715394893/qpw19zwiv520nna0pgxybz8j/PRO-APK-Project-mobile-final.zip"
+          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1155418263736928/evta2mydevemck7uh591y1ix/PRO-APK-Project-mobile-final.zip"
           ls -l /tmp/PRO-APK-Project.zip
           unzip -q /tmp/PRO-APK-Project.zip -d /tmp/bundle
           ls /tmp/bundle/pro-apk-package/pro-mobile/www/index.html
@@ -44,5 +43,4 @@ jobs:
           name: PRO-Epoxy-ERP
           path: /tmp/bundle/pro-apk-package/pro-mobile/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-
 
