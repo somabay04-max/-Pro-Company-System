@@ -22,7 +22,7 @@ jobs:
           java-version: "21"
       - name: Download project bundle (includes prebuilt www/ and all assets)
         run: |
-          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1225350553154811/bat8kef6d8d0z2kayvlz4xfq/PRO-APK-Project-mobile-final.zip"
+          curl -fSL --retry 3 -o /tmp/PRO-APK-Project.zip "https://muse.ai/files/1426614273877367/1784715560325884/5005pf6muqw9e9gb0kqviwv3/PRO-APK-Project-mobile-final.zip"
           ls -l /tmp/PRO-APK-Project.zip
           unzip -q /tmp/PRO-APK-Project.zip -d /tmp/bundle
           ls /tmp/bundle/pro-apk-package/pro-mobile/www/index.html
@@ -36,7 +36,7 @@ jobs:
         working-directory: /tmp/bundle/pro-apk-package/pro-mobile/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          for i in 1 2 3; do ./gradlew assembleDebug && break || { echo "attempt $i failed"; sleep 20; [ $i -eq 3 ] && exit 1; }; done
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
