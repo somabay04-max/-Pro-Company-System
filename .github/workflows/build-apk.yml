@@ -1,4 +1,4 @@
-name: Build APK round23
+name: Build APK round24
 
 on:
   push:
@@ -22,9 +22,9 @@ jobs:
           java-version: "21"
       - name: Download project bundle (includes prebuilt www/ and all assets)
         run: |
-          curl -fSL --retry 3 -o /tmp/PRO-APK-Project-round23.zip "https://muse.ai/files/1426614273877367/4481519995394433/x1cp320gizrtw9xvkf1ma1q9/PRO-APK-Project-mobile-final-round23.zip"
-          ls -l /tmp/PRO-APK-Project-round23.zip
-          unzip -q /tmp/PRO-APK-Project-round23.zip -d /tmp/bundle
+          curl -fSL --retry 3 -o /tmp/PRO-APK-Project-round24.zip "https://muse.ai/files/1426614273877367/1198588472601903/i19pu27jmr2q1hxtjqayelgj/PRO-APK-Project-mobile-final-round24.zip"
+          ls -l /tmp/PRO-APK-Project-round24.zip
+          unzip -q /tmp/PRO-APK-Project-round24.zip -d /tmp/bundle
           ls /tmp/bundle/pro-apk-package/pro-mobile/www/index.html
       - name: Install dependencies
         working-directory: /tmp/bundle/pro-apk-package/pro-mobile
@@ -40,7 +40,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: PRO-Epoxy-ERP-round23
+          name: PRO-Epoxy-ERP-round24
           path: /tmp/bundle/pro-apk-package/pro-mobile/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
 
